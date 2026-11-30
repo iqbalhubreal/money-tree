@@ -1,0 +1,543 @@
+{
+  "baseTapValue": 1.0,
+  "costGrowth": 1.15,
+  "offlineCapHours": 8.0,
+  "offlineRate": 0.5,
+  "seedBonusPerSeed": 0.05,
+  "seedDivisor": 1000000.0,
+  "stageThresholds": [
+    0,
+    150,
+    3000,
+    60000,
+    400000
+  ],
+  "upgrades": [
+    {
+      "id": "water",
+      "name": "Water",
+      "emoji": "💧",
+      "description": "More coins per tap",
+      "kind": "TAP_FLAT",
+      "baseCost": 10,
+      "perLevel": 0.5
+    },
+    {
+      "id": "sunlight",
+      "name": "Sunlight",
+      "emoji": "☀️",
+      "description": "Coins per second",
+      "kind": "CPS_FLAT",
+      "baseCost": 50,
+      "perLevel": 0.5
+    },
+    {
+      "id": "fertilizer",
+      "name": "Fertilizer",
+      "emoji": "🌱",
+      "description": "Big boost to coins per second",
+      "kind": "CPS_FLAT",
+      "baseCost": 400,
+      "perLevel": 5
+    },
+    {
+      "id": "branches",
+      "name": "Branches",
+      "emoji": "🌿",
+      "description": "Multiplies all passive income",
+      "kind": "CPS_MULT",
+      "baseCost": 2500,
+      "perLevel": 0.05
+    },
+    {
+      "id": "auto",
+      "name": "Auto-harvest",
+      "emoji": "🤖",
+      "description": "Taps the tree for you (taps per second)",
+      "kind": "AUTO_TAP",
+      "baseCost": 200,
+      "perLevel": 0.125
+    }
+  ],
+  "species": [
+    {
+      "id": "banyan",
+      "name": "Banyan",
+      "emoji": "🌳",
+      "description": "Wide and steady. A balanced all-rounder.",
+      "unlockReplants": 0,
+      "tapMultiplier": 1.0,
+      "cpsMultiplier": 1.0,
+      "stageScale": 1.0,
+      "canopyWidth": 1.2,
+      "trunkColor": "#8B5E3C",
+      "leafDark": "#4C9A5B",
+      "leafLight": "#7CC47C",
+      "fruitColor": "#F5C542"
+    },
+    {
+      "id": "neem",
+      "name": "Neem",
+      "emoji": "🌿",
+      "description": "Tall and patient. Earns more on its own, but taps are weaker.",
+      "unlockReplants": 1,
+      "tapMultiplier": 0.8,
+      "cpsMultiplier": 1.3,
+      "stageScale": 1.2,
+      "canopyWidth": 0.9,
+      "trunkColor": "#7A5230",
+      "leafDark": "#2F8F73",
+      "leafLight": "#66C3A0",
+      "fruitColor": "#E8D44D"
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "emoji": "🥭",
+      "description": "Loves attention. Strong taps, slightly less passive income.",
+      "unlockReplants": 2,
+      "tapMultiplier": 1.5,
+      "cpsMultiplier": 0.9,
+      "stageScale": 1.5,
+      "canopyWidth": 1.0,
+      "trunkColor": "#8A5A3A",
+      "leafDark": "#5E9C3E",
+      "leafLight": "#8CC95C",
+      "fruitColor": "#FF9F1C"
+    },
+    {
+      "id": "bonsai",
+      "name": "Bonsai",
+      "emoji": "🪴",
+      "description": "Small, quick to grow and well balanced. A reward for dedicated growers.",
+      "unlockReplants": 3,
+      "tapMultiplier": 1.2,
+      "cpsMultiplier": 1.2,
+      "stageScale": 0.6,
+      "canopyWidth": 0.7,
+      "size": 0.7,
+      "trunkColor": "#6B4A32",
+      "leafDark": "#2E7D4F",
+      "leafLight": "#58B07A",
+      "fruitColor": "#E85D75"
+    }
+  ],
+  "rainBonus": 0.2,
+  "weatherBaseUrl": "https://api.open-meteo.com/v1/forecast",
+  "weatherApiKey": "",
+  "cities": [
+    {
+      "id": "delhi",
+      "name": "Delhi",
+      "lat": 28.61,
+      "lon": 77.21
+    },
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata",
+      "lat": 22.57,
+      "lon": 88.36
+    },
+    {
+      "id": "chennai",
+      "name": "Chennai",
+      "lat": 13.08,
+      "lon": 80.27
+    },
+    {
+      "id": "bengaluru",
+      "name": "Bengaluru",
+      "lat": 12.97,
+      "lon": 77.59
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "lat": 17.39,
+      "lon": 78.49
+    },
+    {
+      "id": "pune",
+      "name": "Pune",
+      "lat": 18.52,
+      "lon": 73.86
+    },
+    {
+      "id": "ahmedabad",
+      "name": "Ahmedabad",
+      "lat": 23.02,
+      "lon": 72.57
+    },
+    {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "lat": 26.91,
+      "lon": 75.79
+    },
+    {
+      "id": "lucknow",
+      "name": "Lucknow",
+      "lat": 26.85,
+      "lon": 80.95
+    },
+    {
+      "id": "patna",
+      "name": "Patna",
+      "lat": 25.59,
+      "lon": 85.14
+    },
+    {
+      "id": "guwahati",
+      "name": "Guwahati",
+      "lat": 26.14,
+      "lon": 91.74
+    },
+    {
+      "id": "bhubaneswar",
+      "name": "Bhubaneswar",
+      "lat": 20.3,
+      "lon": 85.82
+    },
+    {
+      "id": "kharagpur",
+      "name": "Kharagpur",
+      "lat": 22.35,
+      "lon": 87.23
+    },
+    {
+      "id": "kochi",
+      "name": "Kochi",
+      "lat": 9.93,
+      "lon": 76.27
+    },
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "lat": 30.73,
+      "lon": 76.78
+    }
+  ],
+  "festivals": [
+    {
+      "id": "diwali",
+      "name": "Diwali",
+      "emoji": "🪔",
+      "fruitColor": "#FF8C00",
+      "bonus": 0.1,
+      "windows": [
+        {
+          "start": "2026-11-06",
+          "end": "2026-11-10"
+        },
+        {
+          "start": "2027-10-27",
+          "end": "2027-10-31"
+        }
+      ]
+    },
+    {
+      "id": "holi",
+      "name": "Holi",
+      "emoji": "🎨",
+      "fruitColor": "#E91E8C",
+      "bonus": 0.1,
+      "windows": [
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-23"
+        },
+        {
+          "start": "2028-03-09",
+          "end": "2028-03-13"
+        }
+      ]
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "emoji": "🎄",
+      "fruitColor": "#D32F2F",
+      "bonus": 0.1,
+      "windows": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-26"
+        },
+        {
+          "start": "2027-12-24",
+          "end": "2027-12-26"
+        },
+        {
+          "start": "2028-12-24",
+          "end": "2028-12-26"
+        }
+      ]
+    }
+  ],
+  "harvest": {
+    "intervalSeconds": 180,
+    "rewardIncomeSeconds": 180,
+    "minRewardTaps": 30,
+    "autoFactor": 0.5
+  },
+  "hazardIntervalSeconds": 240,
+  "hazardMinRunCoins": 500,
+  "hazards": [
+    {
+      "id": "pest",
+      "name": "Pests!",
+      "emoji": "🐛",
+      "tapsNeeded": 6,
+      "timeLimitSeconds": 30,
+      "incomePenalty": 0.3,
+      "rewardSeconds": 60
+    },
+    {
+      "id": "storm",
+      "name": "Storm!",
+      "emoji": "⛈️",
+      "tapsNeeded": 12,
+      "timeLimitSeconds": 10,
+      "incomePenalty": 0.0,
+      "rewardSeconds": 120
+    }
+  ],
+  "streakRewards": [
+    {
+      "minCoins": 50,
+      "incomeSeconds": 120
+    },
+    {
+      "minCoins": 100,
+      "incomeSeconds": 180
+    },
+    {
+      "minCoins": 200,
+      "incomeSeconds": 300
+    },
+    {
+      "minCoins": 400,
+      "incomeSeconds": 480
+    },
+    {
+      "minCoins": 800,
+      "incomeSeconds": 720
+    },
+    {
+      "minCoins": 1500,
+      "incomeSeconds": 1080
+    },
+    {
+      "minCoins": 3000,
+      "incomeSeconds": 1800
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first_tap",
+      "name": "First Drop",
+      "emoji": "💧",
+      "description": "Water your tree for the first time",
+      "stat": "totalTaps",
+      "target": 1,
+      "rewardCoins": 20,
+      "rewardSeconds": 30
+    },
+    {
+      "id": "taps_100",
+      "name": "Green Thumb",
+      "emoji": "👍",
+      "description": "Tap 100 times",
+      "stat": "totalTaps",
+      "target": 100,
+      "rewardCoins": 50,
+      "rewardSeconds": 60
+    },
+    {
+      "id": "taps_1000",
+      "name": "Rainmaker",
+      "emoji": "🌦️",
+      "description": "Tap 1,000 times",
+      "stat": "totalTaps",
+      "target": 1000,
+      "rewardCoins": 300,
+      "rewardSeconds": 180
+    },
+    {
+      "id": "taps_10000",
+      "name": "Tap Master",
+      "emoji": "⚡",
+      "description": "Tap 10,000 times",
+      "stat": "totalTaps",
+      "target": 10000,
+      "rewardCoins": 2000,
+      "rewardSeconds": 600
+    },
+    {
+      "id": "coins_1k",
+      "name": "Pocket Change",
+      "emoji": "🪙",
+      "description": "Earn 1,000 coins in total",
+      "stat": "lifetimeCoins",
+      "target": 1000,
+      "rewardCoins": 50,
+      "rewardSeconds": 60
+    },
+    {
+      "id": "coins_100k",
+      "name": "Small Fortune",
+      "emoji": "💰",
+      "description": "Earn 100,000 coins in total",
+      "stat": "lifetimeCoins",
+      "target": 100000,
+      "rewardCoins": 500,
+      "rewardSeconds": 180
+    },
+    {
+      "id": "coins_10m",
+      "name": "Tycoon",
+      "emoji": "🏦",
+      "description": "Earn 10 million coins in total",
+      "stat": "lifetimeCoins",
+      "target": 10000000,
+      "rewardCoins": 3000,
+      "rewardSeconds": 600
+    },
+    {
+      "id": "upgrades_1",
+      "name": "Upgrader",
+      "emoji": "⬆️",
+      "description": "Buy your first upgrade",
+      "stat": "upgradesBought",
+      "target": 1,
+      "rewardCoins": 20,
+      "rewardSeconds": 30
+    },
+    {
+      "id": "upgrades_25",
+      "name": "Investor",
+      "emoji": "📈",
+      "description": "Buy 25 upgrades",
+      "stat": "upgradesBought",
+      "target": 25,
+      "rewardCoins": 200,
+      "rewardSeconds": 120
+    },
+    {
+      "id": "upgrades_100",
+      "name": "Master Gardener",
+      "emoji": "🧑‍🌾",
+      "description": "Buy 100 upgrades",
+      "stat": "upgradesBought",
+      "target": 100,
+      "rewardCoins": 1500,
+      "rewardSeconds": 420
+    },
+    {
+      "id": "level_10",
+      "name": "Level 10",
+      "emoji": "🔟",
+      "description": "Take any upgrade to level 10",
+      "stat": "maxLevel",
+      "target": 10,
+      "rewardCoins": 300,
+      "rewardSeconds": 120
+    },
+    {
+      "id": "level_25",
+      "name": "Level 25",
+      "emoji": "🌟",
+      "description": "Take any upgrade to level 25",
+      "stat": "maxLevel",
+      "target": 25,
+      "rewardCoins": 2500,
+      "rewardSeconds": 480
+    },
+    {
+      "id": "first_replant",
+      "name": "Fresh Start",
+      "emoji": "🌰",
+      "description": "Replant your tree for the first time",
+      "stat": "replants",
+      "target": 1,
+      "rewardCoins": 500,
+      "rewardSeconds": 300
+    },
+    {
+      "id": "replants_5",
+      "name": "Seasoned Grower",
+      "emoji": "🔁",
+      "description": "Replant 5 times",
+      "stat": "replants",
+      "target": 5,
+      "rewardCoins": 3000,
+      "rewardSeconds": 900
+    },
+    {
+      "id": "harvest_1",
+      "name": "First Fruit",
+      "emoji": "🍎",
+      "description": "Harvest a ripe fruit",
+      "stat": "harvests",
+      "target": 1,
+      "rewardCoins": 50,
+      "rewardSeconds": 60
+    },
+    {
+      "id": "harvest_25",
+      "name": "Orchard Keeper",
+      "emoji": "🧺",
+      "description": "Harvest 25 fruits",
+      "stat": "harvests",
+      "target": 25,
+      "rewardCoins": 1000,
+      "rewardSeconds": 300
+    },
+    {
+      "id": "hazard_1",
+      "name": "Pest Control",
+      "emoji": "🐛",
+      "description": "Resolve a pest or storm",
+      "stat": "hazardsResolved",
+      "target": 1,
+      "rewardCoins": 100,
+      "rewardSeconds": 60
+    },
+    {
+      "id": "hazard_10",
+      "name": "Storm Chaser",
+      "emoji": "⛈️",
+      "description": "Resolve 10 pests or storms",
+      "stat": "hazardsResolved",
+      "target": 10,
+      "rewardCoins": 1500,
+      "rewardSeconds": 300
+    },
+    {
+      "id": "streak_7",
+      "name": "Dedicated",
+      "emoji": "🔥",
+      "description": "Reach a 7-day login streak",
+      "stat": "bestStreak",
+      "target": 7,
+      "rewardCoins": 2000,
+      "rewardSeconds": 600
+    },
+    {
+      "id": "all_species",
+      "name": "Botanist",
+      "emoji": "🌳",
+      "description": "Unlock all tree species",
+      "stat": "speciesUnlocked",
+      "target": 4,
+      "rewardCoins": 5000,
+      "rewardSeconds": 900
+    }
+  ]
+}
